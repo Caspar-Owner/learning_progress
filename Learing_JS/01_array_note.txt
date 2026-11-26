@@ -1,0 +1,80 @@
+// // array 
+
+// const my_array =[ 0,1,2,3,4,5, "prabhash"]
+// let myhero = ["supeerman", "spiderman"]
+// console.log(my_array , myhero[1])
+
+// //  array medthods
+
+// // push() to add elements
+// my_array.push(39)
+// console.log(my_array)
+
+// // pop() to remove last object
+// my_array.pop()
+// console.log(my_array)
+
+// // unshift() add any element to the first position
+// my_array.unshift(0 , 32)
+// console.log(my_array)
+
+// // shift() remove any element from the first position
+// my_array.shift(0)
+// console.log(my_array)
+
+// // .includes() to find if any element is in the array or not (Ture/False)
+// console.log(my_array.includes(2))
+
+// // .indexOf() find location/position of an element in the array
+// console.log(my_array.indexOf(2))
+
+// // .join() covert array to typeof string
+// const newarray = my_array.join()
+// console.log(typeof(newarray))
+// console.log(newarray)
+
+// slice, splice 
+// // slice gets the range u requrier 
+// // splice gets the range u requrier ,and altor the array and removes the range from the array 
+const myArray = [0,1,2,3,4,5]
+console.log("A", myArray.slice(1,4))
+console.log("A",myArray)
+console.log("B",myArray.splice(1,4))
+console.log("B",myArray)
+
+
+2nd array method 
+
+const marvel_hero = ["ironman", "thor", "loki"]
+const dc_hero = ["superman", "wonderwoman", "flash"]
+
+// // push is a bit problemmatic in getting array in array 
+// marvel_hero.push(dc_hero)
+// console.log(marvel_hero)
+
+// // concat is good for this array marage 2 array
+// const allHero = marvel_hero.concat(dc_hero)
+// console.log(allHero)
+
+// spread is easy then concat
+const allHero = [...dc_hero, ...marvel_hero]
+console.log(allHero)
+
+//.flat() make easy to use array
+const messyArray = [1,2,3,4,5,[1,2,3],[1,2,3,4[1,2,3]]]
+const goodArray = messyArray.flat(Infinity)
+// const goodArray = messyArray.flat(3)
+console.log(goodArray)
+
+// .isArray() asks if the object a array ? (Ture/False)
+console.log(Array.isArray("prabhash"))
+// .from() convert elent to array
+console.log(Array.from("prabhash"))
+
+console.log(Array.from({name : "prabhash"}))
+
+// .of() gets all the element and combine all to one array
+let goal1 = 100
+let goal2 = 150
+let goal3 = 200
+console.log(Array.of(goal1, goal2, goal3))
